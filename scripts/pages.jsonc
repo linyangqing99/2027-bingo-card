@@ -1,0 +1,13 @@
+{
+  "name": "2027-bingo-card",
+  "pages_build_output_dir": "dist",
+  "compatibility_date": "2026-06-10",
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "2027-bingo-card",
+      "database_id": "dae58bb3-af19-4c12-98a8-5456ccc2fbe1",
+      "migrations_dir": "migrations",
+    },
+  ],
+}

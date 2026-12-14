@@ -1,0 +1,273 @@
+.share-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  font-size: 15px;
+  margin: 10px 0;
+  padding: 9px 0;
+  border-top: 2px dashed #17233b47;
+}
+.share-row div {
+  flex: 0 0 100%;
+  overflow-wrap: anywhere;
+}
+.share-row i,
+.called {
+  display: inline-block;
+  width: 13px;
+  height: 13px;
+  margin-right: 4px;
+  border-radius: 50%;
+  border: 1px solid var(--navy);
+}
+.called {
+  position: absolute;
+  left: 5%;
+  top: 4%;
+  width: 2.4cqw;
+  height: 2.4cqw;
+}
+.slip h3 {
+  margin-top: 16px;
+}
+.invite h1,
+.envelope em {
+  font: clamp(64px, 8vw, 128px)/1 Titan;
+  letter-spacing: -0.06em;
+  color: var(--white);
+  -webkit-text-stroke: 3px var(--navy);
+  text-shadow: 0 0.06em var(--navy);
+  transform: rotate(-5deg);
+  margin-bottom: 26px;
+}
+.invite .table {
+  grid-row: 1/4;
+}
+.invite .controls {
+  grid-row: 2/4;
+}
+.invite label {
+  font-weight: 800;
+}
+.invite .square:disabled {
+  cursor: default;
+  color: inherit;
+}
+.inks {
+  display: flex;
+  justify-content: space-evenly;
+  gap: 5px;
+  margin: 13px 0;
+}
+.inks button {
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  background: var(--color);
+  border: 2px solid;
+}
+.inks button[aria-pressed='true'] {
+  box-shadow:
+    0 0 0 3px var(--white),
+    0 0 0 5px var(--navy);
+}
+.envelope {
+  position: fixed;
+  inset: 0;
+  z-index: 7;
+  display: grid;
+  place-items: center;
+  pointer-events: none;
+  background: var(--sky);
+  animation: unveil 0.55s 1.32s both;
+}
+.mail {
+  width: min(78vw, 460px);
+  aspect-ratio: 1.58;
+  border: 3px solid;
+  background: #f6a523;
+  position: relative;
+  border-radius: 10px;
+  box-shadow: 0 10px var(--navy);
+  animation: arrive 0.5s ease-out both;
+  container-type: inline-size;
+}
+.mail b,
+.mail i,
+.mail em {
+  position: absolute;
+  inset: 0;
+  display: block;
+}
+.mail i {
+  background: #ec3549;
+  clip-path: polygon(0 0, 100% 0, 50% 72%);
+  transform-origin: 50% 0;
+  animation: unfold 0.5s 0.46s ease-in-out both;
+}
+.mail b {
+  clip-path: polygon(0 0, 50% 60%, 100% 0, 100% 100%, 0 100%);
+  background: conic-gradient(
+    from -90deg at 50% 55%,
+    #ffed9a 0 25%,
+    #ffde48 25% 36%,
+    #ffca29 36% 64%,
+    #ffde48 64%
+  );
+}
+.mail em {
+  background: var(--white);
+  color: var(--red);
+  font: 15cqw/1 Titan;
+  display: grid;
+  place-items: center;
+  inset: 4% 5%;
+  -webkit-text-stroke: 0.6cqw var(--navy);
+  border: 3px solid var(--navy);
+  border-radius: 9px;
+  transform: rotate(-2deg);
+  animation: letter 0.65s 0.69s both;
+  margin: 0;
+}
+.mail img {
+  z-index: 3;
+  position: absolute;
+  left: 40%;
+  top: 43%;
+  width: 20%;
+  height: auto;
+}
+@keyframes arrive {
+  from {
+    translate: 0 80vh;
+    rotate: -18deg;
+  }
+  to {
+    rotate: 3deg;
+  }
+}
+@keyframes unfold {
+  from {
+    z-index: 2;
+  }
+  to {
+    transform: rotateX(180deg);
+    z-index: 0;
+  }
+}
+@keyframes letter {
+  from {
+    translate: 0 30%;
+    opacity: 0;
+  }
+  40% {
+    opacity: 1;
+  }
+  to {
+    translate: 0 -45%;
+  }
+}
+@keyframes unveil {
+  to {
+    opacity: 0;
+    visibility: hidden;
+  }
+}
+@media (max-width: 790px) {
+  .invite .table,
+  .invite .controls {
+    grid-area: auto;
+  }
+  .invite .controls {
+    display: block;
+    margin-top: 25px;
+  }
+  .invite h1 {
+    font-size: 52px;
+    margin-bottom: 14px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .envelope {
+    display: none;
+  }
+}
+
+.sharing .share-note:empty {
+  display: none;
+}
+.sharing .newest {
+  border: 0;
+  margin: 0 0 14px;
+  padding: 0;
+  gap: 5px;
+}
+.newest > a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 46px;
+  background: white;
+  border: 2px dashed var(--navy);
+  border-radius: 12px;
+  width: 100%;
+  padding: 8px;
+  overflow-wrap: anywhere;
+  font-size: 16px;
+  font-weight: 750;
+}
+.newest .link-actions {
+  display: flex;
+  gap: 9px;
+  margin: 9px 0;
+}
+.newest .link-actions button {
+  flex: 1;
+  padding: 0 13px;
+}
+.newest .link-actions button:first-child {
+  flex: 2;
+  font-size: 18px;
+}
+.newest #calls-0 {
+  flex: 1;
+  min-width: 0;
+}
+.newest p {
+  margin-bottom: 0;
+}
+.sharing .note {
+  margin: 0;
+  padding-top: 15px;
+  border-top: 2px dashed #15233d4f;
+}
+.sharing #create {
+  margin-top: 14px;
+}
+.sharing #create.plain {
+  margin: 3px 0 0;
+}
+.sharing #create.plain svg {
+  display: none;
+}
+.sharing .share-row > a,
+.share-row button {
+  min-height: 44px;
+}
+.share-row:not(.newest) a {
+  display: inline-flex;
+  align-items: center;
+}
+@media (max-width: 365px) {
+  .newest .link-actions button {
+    padding: 0 7px;
+  }
+  .newest .link-actions button:first-child {
+    font-size: 16px;
+  }
+  .newest > a {
+    font-size: 14px;
+  }
+}

@@ -1,0 +1,370 @@
+@media (max-width: 1180px) {
+  .layout {
+    width: 87%;
+    grid-template-columns: 43% 49%;
+    column-gap: 8%;
+  }
+  .pen {
+    width: 15%;
+    right: -15%;
+    transform: rotate(9deg);
+  }
+  .hint {
+    right: -16%;
+    width: 14%;
+    top: 6%;
+  }
+  .box,
+  .push {
+    font-size: 16px;
+    padding: 0 15px;
+  }
+  .toolbar,
+  .row {
+    gap: 9px;
+  }
+  .switch button,
+  .small {
+    font-size: 15px;
+    padding: 0 12px;
+  }
+  .links {
+    gap: 18px;
+  }
+  .user {
+    gap: 16px;
+  }
+}
+@media (max-width: 980px) {
+  .links {
+    display: none;
+  }
+  .mobile-menu {
+    display: flex;
+    width: 44px;
+    font-size: 21px;
+  }
+  .layout {
+    width: 91%;
+    grid-template-columns: 43% 51%;
+    column-gap: 6%;
+  }
+  .pen,
+  .hint {
+    display: none;
+  }
+  .actions .push,
+  .box {
+    font-size: 15px;
+    min-height: 50px;
+    gap: 6px;
+    padding: 0 10px;
+  }
+  .minor {
+    font-size: 14px;
+    gap: 16px;
+  }
+  .switch button,
+  .small {
+    font-size: 14px;
+    padding: 0 9px;
+    gap: 4px;
+  }
+}
+@media (max-width: 790px) {
+  nav {
+    height: 66px;
+    width: 92%;
+  }
+  .logo svg {
+    width: 33px;
+    height: 33px;
+    margin-right: 2px;
+  }
+  .logo span {
+    font-size: 32px;
+  }
+  .logo b {
+    font-size: 11px;
+    padding: 4px;
+  }
+  .user {
+    gap: 4px;
+  }
+  .pill {
+    font-size: 14px;
+    padding: 0 14px;
+    min-height: 44px;
+    box-shadow: none;
+    background: none;
+    border: none;
+  }
+  .mobile-menu {
+    margin-right: -8px;
+  }
+  .layout {
+    width: min(91%, 500px);
+    padding: 8px 0 30px;
+    grid-template-columns: 1fr;
+    grid-template-rows: auto;
+    min-height: 0;
+    gap: 0;
+  }
+  .table,
+  .controls,
+  .toolbar,
+  .intro {
+    grid-area: auto;
+    min-width: 0;
+  }
+  .intro {
+    order: 1;
+  }
+  .table {
+    order: 2;
+    width: 98%;
+    margin: 12px auto 0;
+  }
+  .toolbar {
+    order: 3;
+    margin: 23px auto 12px;
+    justify-content: space-between;
+    gap: 5px;
+  }
+  .controls {
+    order: 4;
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 11px;
+  }
+  .row {
+    margin: 0;
+  }
+  .picks,
+  .actions {
+    display: contents;
+  }
+  .theme {
+    grid-column: 1;
+    grid-row: 1;
+  }
+  .picks button:nth-child(2) {
+    grid-column: 1;
+    grid-row: 2;
+  }
+  .actions button:nth-child(1) {
+    grid-column: 2;
+    grid-row: 1;
+  }
+  .actions button:nth-child(2) {
+    grid-column: 2;
+    grid-row: 2;
+  }
+  .controls {
+    grid-template-columns: 1.07fr 1fr;
+    gap: 12px 8px;
+  }
+  .minor {
+    grid-column: 1/-1;
+  }
+  .theme > svg:first-child {
+    width: 23px;
+    height: 23px;
+  }
+  .minor {
+    order: 3;
+    font-size: 15px;
+    gap: 22px;
+  }
+  .hero-title {
+    width: 100%;
+    margin: 0 auto;
+  }
+  .intro p {
+    font-size: 14px;
+    line-height: 1.25;
+    max-width: 96%;
+    margin: 4px auto 0;
+  }
+  .intro:has(.hero-title) p {
+    font-size: 0;
+  }
+  .intro:has(.hero-title) p:after {
+    content: 'Tap to stamp your 2027 bingo card.';
+    font-size: 14px;
+  }
+  .poster {
+    display: flex;
+    align-items: center;
+    padding: 2% 0 4%;
+    transform: rotate(-2deg);
+    justify-content: center;
+  }
+  .year {
+    width: 42%;
+    gap: 1%;
+  }
+  .ball {
+    width: 24%;
+  }
+  .ball i {
+    font-size: 5.75cqw;
+  }
+  .big {
+    font-size: 14.9cqw;
+    letter-spacing: -0.17cqw;
+    margin: 0 0 0 1%;
+  }
+  .big:before {
+    -webkit-text-stroke: 1.55cqw var(--navy);
+    text-shadow: 0 1.7cqw var(--navy);
+  }
+  .tag {
+    position: absolute;
+    bottom: 0;
+    right: 5%;
+    font-size: 6cqw;
+    letter-spacing: -0.1cqw;
+    margin: 0;
+  }
+  .tag:before {
+    -webkit-text-stroke: 1cqw var(--navy);
+    text-shadow: 0 0.7cqw var(--navy);
+  }
+  .spark,
+  .rays {
+    display: none;
+  }
+  .deck {
+    transform: rotate(1.4deg);
+  }
+  .deck:before {
+    transform: rotate(-4.4deg);
+    box-shadow: 0 3px var(--navy);
+  }
+  .switch button,
+  .small {
+    padding: 0 10px;
+    font-size: 14px;
+    gap: 4px;
+  }
+  .switch {
+    padding: 2px;
+  }
+  .switch button {
+    min-height: 44px;
+  }
+  .small {
+    min-height: 46px;
+  }
+  .box {
+    min-height: 48px;
+    gap: 5px;
+    padding: 0 10px;
+  }
+  .theme {
+    font-size: 14px;
+    min-width: 0;
+    white-space: normal;
+    text-align: left;
+  }
+  .actions .push {
+    min-height: 48px;
+  }
+  .actions .push {
+    font-size: 16px;
+  }
+  .sub-head {
+    margin: 12px 0;
+  }
+  .sub-head .year {
+    display: none;
+  }
+  .sub-head h1 {
+    font-size: 9cqw;
+    margin: 0;
+  }
+  .confetti {
+    opacity: 0.6;
+    mask-image: linear-gradient(90deg, #000 0, transparent 12% 88%, #000);
+  }
+}
+@media (max-width: 560px) {
+  .shop {
+    display: none;
+  }
+  .square {
+    font-size: calc(3.06cqw * var(--fit));
+  }
+}
+@media (max-width: 380px) {
+  .switch button,
+  .small {
+    padding: 0 8px;
+    font-size: 13px;
+  }
+  .switch button svg {
+    display: none;
+  }
+  .actions .push {
+    font-size: 14px;
+  }
+  .minor {
+    gap: 12px;
+  }
+  .layout {
+    width: 93%;
+  }
+  .logo b,
+  .theme > svg:first-child {
+    display: none;
+  }
+}
+
+@media (max-height: 720px) and (max-width: 560px) {
+  nav {
+    height: 54px;
+  }
+  .layout {
+    padding-top: 0;
+  }
+  .hero-title {
+    width: 91%;
+  }
+  .intro:has(.hero-title) p {
+    display: none;
+  }
+  .toolbar {
+    margin: 19px auto 9px;
+  }
+  .table {
+    margin-top: 9px;
+  }
+}
+@media (min-width: 1181px) and (max-height: 835px) {
+  .layout {
+    width: min(78%, 1060px);
+    padding: 28px 0 34px;
+  }
+  nav {
+    height: 77px;
+  }
+}
+@media (min-width: 791px) and (max-height: 740px) {
+  .layout {
+    width: min(85%, 950px);
+    padding: 28px 0 35px;
+  }
+  nav {
+    height: 68px;
+  }
+  .actions .push {
+    min-height: 52px;
+    font-size: 16px;
+    padding: 0 12px;
+  }
+  .intro p {
+    margin-bottom: 18px;
+  }
+}
